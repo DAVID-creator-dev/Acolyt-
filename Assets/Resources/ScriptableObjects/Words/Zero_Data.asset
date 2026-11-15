@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef68efb447f33b844b95949f302bcba1, type: 3}
+  m_Name: Zero_Data
+  m_EditorClassIdentifier: Assembly-CSharp::WordDataScriptable
+  syllables:
+  - "z\xE9"
+  - ro
+  word: "z\xE9ro"
+  image: {fileID: -6800450068623887188, guid: b2bf88b45350b99458f9d4428ed0431c, type: 3}

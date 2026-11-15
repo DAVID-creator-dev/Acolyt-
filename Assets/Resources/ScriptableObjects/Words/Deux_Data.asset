@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Deux_Data
   m_EditorClassIdentifier: Assembly-CSharp::WordDataScriptable
   syllables:
-  - deux
+  - deu
   word: deux*
   image: {fileID: 708912541282627844, guid: eed16ef4d9ed53e4d9f9a5248316f75b, type: 3}
