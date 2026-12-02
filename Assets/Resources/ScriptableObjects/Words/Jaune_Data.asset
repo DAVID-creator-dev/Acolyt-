@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Jaune_Data
   m_EditorClassIdentifier: Assembly-CSharp::WordDataScriptable
   syllables:
-  - 'jaune '
+  - jau
+  - ne
   word: jaune
   image: {fileID: 977893169, guid: f04af0061bf6fbb4ca6268f50f67d6c7, type: 3}

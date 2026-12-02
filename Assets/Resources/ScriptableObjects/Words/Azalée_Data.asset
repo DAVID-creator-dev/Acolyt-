@@ -10,10 +10,11 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ef68efb447f33b844b95949f302bcba1, type: 3}
-  m_Name: "\xC9p\xE9e_Data"
+  m_Name: "Azal\xE9e_Data"
   m_EditorClassIdentifier: Assembly-CSharp::WordDataScriptable
   syllables:
-  - "\xE9"
-  - "p\xE9"
-  word: "\xE9p\xE9e"
-  image: {fileID: -3664890817759622037, guid: 6d367ec40d61c1b4892c60653a03e1cf, type: 3}
+  - a
+  - za
+  - "l\xE9e"
+  word: "azal\xE9e"
+  image: {fileID: 21300000, guid: bf43d87372daf2d41b023f47dd37ba97, type: 3}

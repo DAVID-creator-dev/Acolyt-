@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Danse_Data
   m_EditorClassIdentifier: Assembly-CSharp::WordDataScriptable
   syllables:
-  - danse
+  - dan
+  - se
   word: danse
   image: {fileID: -1819985629, guid: 9513befee468b5c4eb915139310d8943, type: 3}

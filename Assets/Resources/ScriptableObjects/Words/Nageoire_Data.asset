@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WordDataScriptable
   syllables:
   - na
-  - geoire
+  - geoi
+  - re
   word: nageoire
   image: {fileID: 7795997448211694426, guid: efed150c573a6524f9a2dbc71d5c5fcc, type: 3}

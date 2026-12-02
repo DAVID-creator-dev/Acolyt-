@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WordDataScriptable
   syllables:
   - pom
-  - pier
+  - pi
+  - er
   word: pompier
   image: {fileID: -1726587310450418028, guid: 71bbd6df23e1a5e45b5e574793f10ef6, type: 3}

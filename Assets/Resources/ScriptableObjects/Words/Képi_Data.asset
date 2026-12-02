@@ -10,10 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ef68efb447f33b844b95949f302bcba1, type: 3}
-  m_Name: JouJoue_Data 1
+  m_Name: "K\xE9pi_Data"
   m_EditorClassIdentifier: Assembly-CSharp::WordDataScriptable
   syllables:
-  - jou
-  - jou
-  word: joujou
-  image: {fileID: -4696832303164296695, guid: 3722e905c2e73dd46863f9bc1be02720, type: 3}
+  - "k\xE9"
+  - "p\xEE"
+  word: "k\xE9pi"
+  image: {fileID: 21300000, guid: 8f643180888bb3144b5002d447be7002, type: 3}

@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Voile_Data
   m_EditorClassIdentifier: Assembly-CSharp::WordDataScriptable
   syllables:
-  - voil
+  - voi
+  - le
   word: voile
   image: {fileID: -5352930202274753709, guid: 475f905e97040c942bdc87fa37745bc3, type: 3}

@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Plage_Data
   m_EditorClassIdentifier: Assembly-CSharp::WordDataScriptable
   syllables:
-  - plage
+  - pla
+  - ge
   word: plage
   image: {fileID: -966901875197482294, guid: d9c6247d42d6b554fbb5dea1f038572b, type: 3}

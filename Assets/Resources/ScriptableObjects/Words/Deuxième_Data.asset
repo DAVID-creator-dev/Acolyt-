@@ -15,6 +15,7 @@ MonoBehaviour:
   syllables:
   - deu
   - xi
-  - "\xE8me"
+  - "\xE8"
+  - me
   word: "deuxi\xE8me"
-  image: {fileID: 708912541282627844, guid: eed16ef4d9ed53e4d9f9a5248316f75b, type: 3}
+  image: {fileID: 8593149013961216068, guid: 1a51d3a5d3fc8da4ba44ce3225808208, type: 3}

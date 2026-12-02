@@ -15,6 +15,7 @@ MonoBehaviour:
   syllables:
   - he
   - xa
-  - gone
+  - go
+  - ne
   word: hexagone
   image: {fileID: -7635125669379047795, guid: 334c05f7c7fc92647b5a72ee1f4212a9, type: 3}

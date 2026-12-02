@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Nasse_Data
   m_EditorClassIdentifier: Assembly-CSharp::WordDataScriptable
   syllables:
-  - nasse
+  - na
+  - sse
   word: nasse
   image: {fileID: 6440687589633968778, guid: cf886b39937cc0246b49632fee850fab, type: 3}
